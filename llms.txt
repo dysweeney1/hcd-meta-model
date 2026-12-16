@@ -1,0 +1,31 @@
+# HCD Meta Model
+
+> Shared sources, definitions, methods and LLM instructions for Alameda County Housing and Community Development (HCD) reporting. Read AGENTS.md first, then the project file for your work.
+
+## Instructions
+- [AGENTS.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/AGENTS.md): rules for any LLM or analyst producing HCD figures
+- [README.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/README.md): what the repository holds and how changes are made
+
+## Standards
+- [standards/charts-and-design.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/standards/charts-and-design.md)
+- [standards/data-rules.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/standards/data-rules.md)
+- [standards/writing-style.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/standards/writing-style.md)
+
+## Registries
+- [registry/definitions.csv](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/registry/definitions.csv)
+- [registry/methods.csv](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/registry/methods.csv)
+- [registry/sources.csv](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/registry/sources.csv)
+
+## Methods
+- [methods/ami-axis.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/methods/ami-axis.md)
+- [methods/household-size-model.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/methods/household-size-model.md)
+- [methods/rent-measures.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/methods/rent-measures.md)
+- [methods/support-placement.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/methods/support-placement.md)
+
+## Projects
+- [projects/_template.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/projects/_template.md)
+- [projects/housing-cost-spectrum.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/projects/housing-cost-spectrum.md)
+- [projects/measure-a1-reporting.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/projects/measure-a1-reporting.md)
+
+## Change log
+- [logs/CHANGELOG.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/logs/CHANGELOG.md)

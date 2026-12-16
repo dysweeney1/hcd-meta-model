@@ -1,0 +1,5 @@
+method_id,name,inputs,outputs,note,status,last_changed
+MTH-HHSIZE,Household size by income and tenure,"SRC-ACS-5Y (B25118, B25009, B19019, B19001); SRC-HUD-IL","Households by size-adjusted share of area median income, by tenure",methods/household-size-model.md,In use,2026-12-15
+MTH-AMI-AXIS,Share of area median income axis,MTH-HHSIZE; SRC-CHAS; SRC-HUD-IL,"Households per point of area median income, 0% to 400%, with cost burden layers",methods/ami-axis.md,In use,2026-12-15
+MTH-SUPPORT,Placement of supported households,SRC-CHAS; SRC-PSH; ALIGN covenant income mix; SRC-HT2030,Supported households by income band; households paying 30% to 50% with no help,methods/support-placement.md,"In use, to refine",2026-12-15
+MTH-RENT,Rent measures for trend comparisons,"SRC-ACS-5Y (B25064, B25058, B25071, B25119); SRC-CPI-RENT; SRC-CPI-ALL; SRC-ZORI",Rent change aligned to CHAS windows,methods/rent-measures.md,Options under review,2026-12-16

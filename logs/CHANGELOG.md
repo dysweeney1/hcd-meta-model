@@ -1,0 +1,29 @@
+# Change log
+
+Dated changes to sources, definitions, methods and rules in this repository. Newest first. Each entry says what changed, the old and new values where there are any, who ruled, and which products need updating.
+
+To be notified of new entries, use **Watch** on this repository.
+
+## 2026-12-16
+
+- **Repository created.** First version of the shared standards, registries, method notes and project files, drawn from the Measure A1 reporting rules and the Housing Cost Spectrum methods. Steward: Dylan Sweeney.
+- **Rent measure options logged (open).** Eight candidate measures for the rent trend beside CHAS compared in `methods/rent-measures.md`; adoption pending (DEF-RENT-TREND).
+
+## 2026-12-15
+
+- **CHAS 2019 to 2023 adopted** for official household counts and cost burden, used as published (DEF-ELI, DEF-COST-BURDEN). Replaces CHAS 2018 to 2022. Ruled by Dylan Sweeney. Products to update: any product citing CHAS 2018 to 2022.
+- **Support placement rule** (DEF-SUPPORT-PLACEMENT, MTH-SUPPORT): CHAS burden is not reduced; support affects renters only and sits among renters paying under 50%; extremely low income capped at its renters paying under 50%. Supersedes the same day's first rule (supported households paying under 30%, overflow taken from burdened renters).
+- **Income placed by household size** (DEF-INCOME-BANDS, MTH-HHSIZE): each household placed by its own size-adjusted share of area median income, replacing four-person cuts.
+- **Share of area median income axis** (MTH-AMI-AXIS) replaces dollar income axes for income spectra.
+
+## 2026-12-14
+
+- **Supportive homes** (DEF-SUPPORTIVE-HOMES): draft Home Together 2030 count, 4,178, owned by Health, Housing and Homelessness Services.
+
+## 2026-12-07
+
+- **Supported households counted once** (DEF-SUPPORTED): "vouchers" means tenant-based vouchers; project-based vouchers counted inside affordable homes.
+
+## 2026-12-03
+
+- **Asking rent** for the housing cost spectrum: $2,790 a month (Zillow, January to June 2026), for now (DEF-MARKET-RENT).
