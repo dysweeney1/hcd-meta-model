@@ -6,6 +6,8 @@ To be notified of new entries, use **Watch** on this repository.
 
 ## 2026-12-16
 
+- **Project files added:** Housing Needs Explorer, Home Is Here, SHIFT and ALIGN. Each is a first draft for its steward to complete.
+- **Sources added:** SRC-SAFMR, SRC-BLS-LAUS, SRC-BLS-QCEW, SRC-HCD-APR, SRC-EVICTIONS, SRC-HPOP, SRC-BLS-PPI, SRC-CONSTRUCTION, SRC-COLBURN.
 - **Repository created.** First version of the shared standards, registries, method notes and project files, drawn from the Measure A1 reporting rules and the Housing Cost Spectrum methods. Steward: Dylan Sweeney.
 - **Rent measure options logged (open).** Eight candidate measures for the rent trend beside CHAS compared in `methods/rent-measures.md`; adoption pending (DEF-RENT-TREND).
 

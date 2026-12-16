@@ -24,8 +24,12 @@
 
 ## Projects
 - [projects/_template.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/projects/_template.md)
+- [projects/align.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/projects/align.md)
+- [projects/home-is-here.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/projects/home-is-here.md)
 - [projects/housing-cost-spectrum.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/projects/housing-cost-spectrum.md)
+- [projects/housing-needs-explorer.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/projects/housing-needs-explorer.md)
 - [projects/measure-a1-reporting.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/projects/measure-a1-reporting.md)
+- [projects/shift.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/projects/shift.md)
 
 ## Change log
 - [logs/CHANGELOG.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/logs/CHANGELOG.md)
