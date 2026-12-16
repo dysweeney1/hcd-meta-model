@@ -6,6 +6,8 @@ To be notified of new entries, use **Watch** on this repository.
 
 ## 2026-12-16
 
+- **Measure A1 project file completed** (`projects/measure-a1-reporting.md`): product addresses with public and latest versions, sources, project definitions, methods and dated rulings through December 7, 2026. The October 2026 fund transfer rule now points to the December 3, 2026 ruling that tracks OakDays and Edes Avenue under the Acquisition and Opportunity Fund. Approved by Dylan Sweeney. Products to update: the Measure A1 overview site and the rental dashboard, which still show the earlier treatment.
+- **Sources added:** SRC-CAPITAL, SRC-MA1-CONTRACTS, SRC-MA1-REPORTS, SRC-PROGRAM-INCOME, SRC-STATE-IL, SRC-BENEFITS, SRC-WHO-CAN-AFFORD, SRC-EEO, SRC-HNE, SRC-HT2026, SRC-PUBLIC-BENEFIT, SRC-BASEMAPS. All were already in use in Measure A1 products; no figure changes. Approved by Dylan Sweeney. Products to update: none.
 - **Home Is Here project file expanded:** products with addresses and versions, source IDs, definitions, project rules and update steps added. Purpose updated to describe the 2026 calendar. Approved by Dylan Sweeney. Products to update: none.
 - **Sources added:** SRC-ZHVI, SRC-BLS-OEWS, SRC-EDD-OEWS, SRC-PMMS, SRC-EPI-WAGES, SRC-TERNER-COMPLEXITY. Approved by Dylan Sweeney. Products to update: none.
 - **SRC-ZORI row repaired:** quotation marks added around the vintage so the comma in $2,790 no longer splits the column. No values changed. Approved by Dylan Sweeney. Products to update: none.
