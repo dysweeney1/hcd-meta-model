@@ -30,6 +30,7 @@ For a ChatGPT custom GPT, a Claude Project or Copilot, paste `AGENTS.md` and the
 | `projects/` | One instruction file per project, plus a template. |
 | `logs/CHANGELOG.md` | Dated record of changes to sources, definitions, methods and rules, for anyone who relies on them. |
 | `llms.txt` | Index of files with raw links, for LLMs. |
+| `skills/hcd-meta-model/SKILL.md` | A Claude skill that loads these rules; can be added as a skill or adapted for other assistants. |
 
 ## What is not here
 

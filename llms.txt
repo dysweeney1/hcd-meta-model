@@ -29,3 +29,6 @@
 
 ## Change log
 - [logs/CHANGELOG.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/logs/CHANGELOG.md)
+
+## Skill
+- [skills/hcd-meta-model/SKILL.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/skills/hcd-meta-model/SKILL.md)
