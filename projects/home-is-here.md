@@ -14,8 +14,8 @@ Home Is Here is HCD's outreach and engagement effort on housing: monthly themes,
 
 | Product | Type | Version or date | Public address | Owns |
 |---|---|---|---|---|
-| Home Is Here site | Website | Live | https://homeishere.alamedacountyca.gov/ | Steward to confirm |
-| Home Is Here page (earlier address) | Web page | Live | https://www.achcd.org/home-is-here/ | No figures of its own |
+| Home Is Here site (current address) | Website | Live | https://homeishere.alamedacountyca.gov/ | No figures of its own; cites the owning dashboards and reports |
+| Home Is Here page (earlier address) | Web page | Live | https://www.achcd.org/home-is-here/ | No figures of its own; link to the current address instead |
 | Housing Needs Explorer | Dashboard | See `projects/housing-needs-explorer.md` | https://www.achcd.org/housing-needs-explorer/ | Housing need figures |
 | HCD Development Cost Simulator | Dashboard | v11, September 2026 | https://www.achcd.org/reports/hcd-development-cost-simulator/ | Modeled estimates; see `projects/shift.md` |
 | HCD Wages and Housing Costs Simulator | Dashboard | v1.3.2, October 15, 2026 | https://www.achcd.org/reports/hcd-wages-and-housing-costs-simulator/ | Modeled estimates of what each occupation can afford |
@@ -45,7 +45,7 @@ The Housing Needs Explorer's sources are listed in its own project file. The sou
 | SRC-SAFMR | Fair Market Rents by ZIP code (simulator) | FY2026 |
 | SRC-ACS-5Y | Median rent (simulator, Issue Brief No. 3) | 2020 to 2024 |
 | SRC-PMMS | Default mortgage rate (simulator) | Week of September 3, 2026 |
-| SRC-CHAS | Cost burden over time (Issue Brief No. 3) | Series published before the 2019 to 2023 release |
+| SRC-CHAS | Cost burden over time (Issue Brief No. 3) | Series published before the 2019 to 2023 release; the next edition uses 2019 to 2023 (ruled December 16, 2026) |
 | SRC-EPI-WAGES | National wage trends (Issue Brief No. 3) | January 2015 |
 | SRC-TERNER-COMPLEXITY | Cost and time of added funding sources (Issue Brief No. 2) | April 2025 |
 
@@ -66,7 +66,9 @@ DEF-MARKET-RENT, DEF-COST-BURDEN, DEF-INCOME-BANDS, DEF-UNITS, DEF-GEOGRAPHY. Wa
 - Release deliverables fall on Fridays.
 - Simulator results are presented as educational estimates. They are not a budget, a lending decision or a price for a specific home.
 - Lessons from Vienna posts are labeled "Part N", with no series total until the length is settled.
+- Links to Home Is Here point to https://homeishere.alamedacountyca.gov/.
 - Links to Measure A1 point to https://measurea1.acgov.org/.
+- Going forward, cost burden uses CHAS 2019 to 2023, income bands use the household size model (`methods/household-size-model.md`), and Fair Market Rents use FY2026 (ruled December 16, 2026).
 - Newsletter HTML must survive the govDelivery editor, which strips inline styles in test sends.
 - Follow `standards/writing-style.md`; public materials at a 6th to 8th grade reading level.
 
@@ -81,4 +83,6 @@ DEF-MARKET-RENT, DEF-COST-BURDEN, DEF-INCOME-BANDS, DEF-UNITS, DEF-GEOGRAPHY. Wa
 ## Open items
 
 - Add any November and December 2026 releases to the products table with their addresses.
-- Write a method note for the Wages and Housing Costs Simulator and add it to `registry/methods.csv`.
+- Update the Wages and Housing Costs Simulator to CHAS 2019 to 2023, the household size model and FY2026 Fair Market Rents (`methods/wages-housing-costs-simulator.md`).
+- Rent growth in Issue Brief No. 3: decide whether it follows the rent trend measure once chosen (DEF-RENT-TREND) or stays a separate, labeled measure.
+- The Home Is Here site footer lists the Homeownership Programs dashboard at v7 (current public version v12) and the Housing Needs Assessment dashboard without a link, and carries a "Draft for review: verify all figures before publication" line. Steward to confirm the footer.

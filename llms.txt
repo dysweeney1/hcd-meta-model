@@ -18,9 +18,15 @@
 
 ## Methods
 - [methods/ami-axis.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/methods/ami-axis.md)
+- [methods/cost-of-layering.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/methods/cost-of-layering.md)
+- [methods/embedded-subsidy.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/methods/embedded-subsidy.md)
 - [methods/household-size-model.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/methods/household-size-model.md)
+- [methods/ma1-construction-contracts.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/methods/ma1-construction-contracts.md)
+- [methods/ma1-expenditure-matching.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/methods/ma1-expenditure-matching.md)
+- [methods/ma1-workforce.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/methods/ma1-workforce.md)
 - [methods/rent-measures.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/methods/rent-measures.md)
 - [methods/support-placement.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/methods/support-placement.md)
+- [methods/wages-housing-costs-simulator.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/methods/wages-housing-costs-simulator.md)
 
 ## Projects
 - [projects/_template.md](https://raw.githubusercontent.com/dysweeney1/hcd-meta-model/main/projects/_template.md)

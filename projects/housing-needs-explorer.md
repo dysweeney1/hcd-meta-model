@@ -57,4 +57,4 @@ An interactive public dashboard of housing needs in Alameda County and its citie
 
 ## Open items
 
-- Confirm which CHAS vintage the explorer shows and whether it matches the adopted 2019 to 2023 release.
+- Move cost burden to CHAS 2019 to 2023, income bands to the household size model, and Fair Market Rents to FY2026 (ruled December 16, 2026). Confirm which CHAS vintage the explorer shows now and label it until updated.

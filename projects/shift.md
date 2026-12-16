@@ -30,7 +30,7 @@ SHIFT is HCD's program for faster, lower-cost housing on infill sites, including
 
 ## Definitions and methods
 
-DEF-DEV-COST, DEF-DEV-STAGES, DEF-INFLATION. Cost model outputs are modeled estimates and carry their coefficients' sources.
+DEF-DEV-COST, DEF-DEV-STAGES, DEF-INFLATION. Methods: MTH-LAYERING (`methods/cost-of-layering.md`), MTH-EMBEDDED-SUBSIDY (`methods/embedded-subsidy.md`). Cost model outputs are modeled estimates and carry their coefficients' sources.
 
 ## Project rules
 

@@ -56,7 +56,7 @@ Every shared figure, its owning dashboard and every place it appears are listed 
 | SRC-EEO | Construction workforce benchmarks | 2014 to 2018 |
 | SRC-MA1-REPORTS | Reporting-period figures as adopted | Annual Report 5 figures as of June 30, 2024 |
 | SRC-PROGRAM-INCOME | Program income added to fund totals | Plan amounts, rounded |
-| SRC-FMR, SRC-TCAC | Market and restricted rent in the embedded subsidy model | 2025 Fair Market Rent, Oakland-Fremont; restricted rent by affordability level and home size |
+| SRC-FMR, SRC-TCAC | Market and restricted rent in the embedded subsidy model | FY2026 Fair Market Rent, Oakland-Fremont, going forward (ruled December 16, 2026); Rental v39 still uses 2025 and needs update. Restricted rent by affordability level and home size |
 | SRC-TERNER-COMPLEXITY | Cost of layering public funding | April 2025 |
 | SRC-PUBLIC-BENEFIT | Public benefit estimates in the rental dashboard's Impact tab | As cited in the dashboard |
 | SRC-BASEMAPS | Project maps | As cited on each map |
@@ -88,13 +88,13 @@ Project terms:
 
 ## Methods
 
-- **Expenditures.** Auditor payees are matched to developments through a crosswalk. Unmatched payees stay visible and marked.
-- **Embedded subsidy.** For each development, the Fair Market Rent at its average home size less the restricted rent at its average affordability level, times the restricted homes, times 55 years. Flat nominal dollars, no growth and no discounting. Reported on two bases, Measure A1-restricted homes and all homes in the project except managers' units; state which.
-- **Cost of layering.** The Terner Center estimate of added cost per home for each added public source, applied to each development's itemized sources. A modeled estimate, from the Development Simulator (`projects/shift.md`; published as the HCD Development Cost Simulator at https://www.achcd.org/reports/hcd-development-cost-simulator/).
-- **Construction estimates.** Where a development has no contract records, values are estimated from the 39 that do and carry an EST tag.
-- **Workforce.** Elation and LCPtracker payroll are combined by project number; hours reported in both systems count once, from LCPtracker. Construction workforce benchmarks come from SRC-EEO.
-
-No method note in `methods/` covers these yet.
+| Method | Note |
+|---|---|
+| Expenditure basis and payee matching | `methods/ma1-expenditure-matching.md` (MTH-MA1-EXPEND) |
+| Embedded subsidy | `methods/embedded-subsidy.md` (MTH-EMBEDDED-SUBSIDY) |
+| Cost of layering public funding, from the Development Simulator (`projects/shift.md`; published as the HCD Development Cost Simulator at https://www.achcd.org/reports/hcd-development-cost-simulator/) | `methods/cost-of-layering.md` (MTH-LAYERING) |
+| Construction contracts and estimates | `methods/ma1-construction-contracts.md` (MTH-MA1-CONTRACTS) |
+| Labor and workforce measures | `methods/ma1-workforce.md` (MTH-MA1-WORKFORCE) |
 
 ## Project rules
 
@@ -124,6 +124,7 @@ Ruled by Dylan Sweeney. A later ruling replaces an earlier one where they differ
 - November 22, 2026: OakDays and Edes Avenue are exempt from the contracting goals and left out of the base. Their payroll still counts.
 - November 30, 2026: Annual Report 6 compares restricted rent with the typical asking rent (SRC-ZORI); by home size it uses a HUD Fair Market Rent measure, because asking rent is not published by home size.
 - December 3, 2026: OakDays and Edes Avenue, the Homekey hotel conversions, are tracked under the Acquisition and Opportunity Fund, and the $21.5 million moved from Homeownership Development goes to that fund. Their homes stay in the rental counts with a note; their dollars are shown under Acquisition and Opportunity. Spending figures do not change.
+- December 16, 2026: Fair Market Rent inputs move to FY2026; CHAS 2019 to 2023 and the household size model apply to all work going forward (Annual Report 6, Section 1 already uses them).
 - December 7, 2026: in Annual Report 6, one note in the Executive Summary explains the OakDays and Edes Avenue treatment in place of asterisks. 95th and International stays in the portfolio as the one new commitment of the period.
 
 ## Update steps
