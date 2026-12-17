@@ -8,6 +8,9 @@ To be notified of new entries, use **Watch** on this repository.
 
 - **Supportive housing costs shown as two estimates** (DEF-OPEX, adopted; new method MTH-PSH-COST): hard operations (building administration, management, maintenance, insurance, utilities, taxes) and critical services, each labeled as an estimate with its basis. No single all-in figure without its split; the State operating cost minimum is shown only as a minimum. Ruled by Dylan Sweeney. Products to update: CAO Legislative Convening deck (cost and operating gap slides) and any product showing supportive housing operating or services costs.
 
+- **Terner Center supportive housing report added** (SRC-TERNER-PSH-2026, in use): Permanent Supportive Housing at a Crossroads, December 8, 2026, for statewide context on supportive housing operating costs and as a cross-check for hard operations and services estimates. Statewide figures; label them as statewide and do not substitute them for Alameda County figures.
+- **Terner Center interim housing brief added** (SRC-TERNER-INTERIM-2026, proposed): Taking Stock of Interim Housing: Lessons from the Bay Area, August 18, 2026.
+
 ## 2026-12-16
 
 - **Fair Market Rents move to FY2026** (SRC-FMR, SRC-SAFMR, DEF-MARKET-RENT) for all work going forward: Oakland-Fremont studio $2,142, 1 bedroom $2,385, 2 bedrooms $2,912, 3 bedrooms $3,724, 4 bedrooms $4,413. Was 2025 in the Measure A1 embedded subsidy model. Ruled by Dylan Sweeney. Products to update: Measure A1 rental dashboard (embedded subsidy), Wages and Housing Costs Simulator, Housing Needs Explorer.
