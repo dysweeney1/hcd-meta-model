@@ -4,6 +4,10 @@ Dated changes to sources, definitions, methods and rules in this repository. New
 
 To be notified of new entries, use **Watch** on this repository.
 
+## 2026-12-17
+
+- **Supportive housing costs shown as two estimates** (DEF-OPEX, adopted; new method MTH-PSH-COST): hard operations (building administration, management, maintenance, insurance, utilities, taxes) and critical services, each labeled as an estimate with its basis. No single all-in figure without its split; the State operating cost minimum is shown only as a minimum. Ruled by Dylan Sweeney. Products to update: CAO Legislative Convening deck (cost and operating gap slides) and any product showing supportive housing operating or services costs.
+
 ## 2026-12-16
 
 - **Fair Market Rents move to FY2026** (SRC-FMR, SRC-SAFMR, DEF-MARKET-RENT) for all work going forward: Oakland-Fremont studio $2,142, 1 bedroom $2,385, 2 bedrooms $2,912, 3 bedrooms $3,724, 4 bedrooms $4,413. Was 2025 in the Measure A1 embedded subsidy model. Ruled by Dylan Sweeney. Products to update: Measure A1 rental dashboard (embedded subsidy), Wages and Housing Costs Simulator, Housing Needs Explorer.
