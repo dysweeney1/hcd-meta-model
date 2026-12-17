@@ -20,6 +20,10 @@ Do not present a single all-in figure without its split. If a source gives only 
 - Show whether resident rent has been netted out of any figure.
 - When projecting costs forward, state the growth rate used for each part. Hard operations and services may grow at different rates.
 
+## Cross-check
+
+The Terner Center's December 2026 report on supportive housing (SRC-TERNER-PSH-2026) gives statewide context. One large developer reported operating costs of about $13,000 to $15,000 per home a year when the county paid for clinical case management, and about $17,000 to $20,000 when the property paid for all services. The report also finds supportive housing properties spend about a third more per home on operations than other tax credit properties, and operating costs rising 5% to 8% a year since the pandemic against a typical 3% underwriting assumption. Label these as statewide or single-developer figures; do not use them in place of Alameda County figures.
+
 ## Limits
 
 - Building reports classify costs inconsistently; front desk and on-site staff can sit in administration or in services.
