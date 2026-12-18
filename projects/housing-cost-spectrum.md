@@ -52,3 +52,6 @@ DEF-INCOME-BANDS, DEF-COST-BURDEN, DEF-SUPPORTED, DEF-SUPPORT-PLACEMENT, DEF-MAR
 - State four-person median ($162,800) differs from the HUD 2026 median ($169,700); the 100% and 120% labels use the State figure.
 - Inclusionary homes not counted separately.
 - Rent measure for the CHAS trend chart to be chosen (`methods/rent-measures.md`).
+- Supportive homes appear two ways with the same total: 3,510 outside affordable homes (data model and dashboard) or 4,178 in all with 668 moved out of affordable homes (build steps). Steward to choose one for display.
+- The dashboard's program-impact panel needs updating for the December 15 placement rule; until then, program removal is computed with the without-support method (MTH-NO-SUPPORT).
+- Public benefit of added homes: the December 15 engine reports the drop in the remaining gap to rent after public dollars; the earlier measure (burden relieved for households without help) is not computed. Definition to rule.

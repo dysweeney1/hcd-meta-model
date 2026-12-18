@@ -6,6 +6,8 @@ To be notified of new entries, use **Watch** on this repository.
 
 ## 2026-12-18
 
+- **Housing Cost Spectrum scenario, program and dollars views rebuilt on the December 15 model** (MTH-SPECTRUM step 9): the build deck's scenario slides (Housing Plan, RHNA, workforce homes, both together, rent pressure, 1,000 more homes, programs held in place, occupations, public dollars) now use HUD CHAS 2019 to 2023 with households placed by size-adjusted share of median income, replacing December 7 figures on the Census dollar axis. No rules changed. Open for the steward: supportive homes shown two ways (3,510 outside affordable homes in the data model, 4,178 in all in the build steps; same total); the dashboard's program-impact panel shows no effect for vouchers and Measure A1 under the December 15 placement rule (figures computed by the step 8 method instead); supportive homes lift about 1,190 households per 1,000 added; public benefit redefined as the drop in the remaining gap to rent pending a ruling; supportive housing operations and services still a combined $15,600 a home (DEF-OPEX requires a split).
+
 - **Housing Cost Spectrum fully documented as nine build steps** (new MTH-SPECTRUM, `methods/spectrum-build.md`), with new notes for the two steps that had none: cost burden layers (MTH-BURDEN-LAYERS) and the without-support view (MTH-NO-SUPPORT). No figures or rules changed; this records the December 15, 2026 model as built. The project file now lists the spectrum artboards and the step-by-step build deck as products.
 
 ## 2026-12-17
