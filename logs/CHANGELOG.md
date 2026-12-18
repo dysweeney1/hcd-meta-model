@@ -4,6 +4,10 @@ Dated changes to sources, definitions, methods and rules in this repository. New
 
 To be notified of new entries, use **Watch** on this repository.
 
+## 2026-12-18
+
+- **Housing Cost Spectrum fully documented as nine build steps** (new MTH-SPECTRUM, `methods/spectrum-build.md`), with new notes for the two steps that had none: cost burden layers (MTH-BURDEN-LAYERS) and the without-support view (MTH-NO-SUPPORT). No figures or rules changed; this records the December 15, 2026 model as built. The project file now lists the spectrum artboards and the step-by-step build deck as products.
+
 ## 2026-12-17
 
 - **Supportive housing costs shown as two estimates** (DEF-OPEX, adopted; new method MTH-PSH-COST): hard operations (building administration, management, maintenance, insurance, utilities, taxes) and critical services, each labeled as an estimate with its basis. No single all-in figure without its split; the State operating cost minimum is shown only as a minimum. Ruled by Dylan Sweeney. Products to update: CAO Legislative Convening deck (cost and operating gap slides) and any product showing supportive housing operating or services costs.

@@ -2,7 +2,7 @@
 
 Steward: Dylan Sweeney, Policy and Programs Manager, HCD
 Status: active
-Last updated: December 16, 2026
+Last updated: December 18, 2026
 
 Read `AGENTS.md` first. This file adds the rules for this project only.
 
@@ -18,6 +18,8 @@ A model of Alameda County households by income and housing cost, showing who can
 | The Housing Cost Spectrum, live | Dashboard | No figures of its own; reads the data model |
 | Legislative Convening deck | Slides | No figures of its own |
 | Behind the Figures | Methods document for partners | No figures of its own |
+| Spectrum artboards | Design canvas, including a build row that shows each step | No figures of its own |
+| How the model is built | Slides: the build step by step, for analysts | No figures of its own |
 
 ## Sources
 
@@ -34,7 +36,7 @@ A model of Alameda County households by income and housing cost, showing who can
 
 ## Definitions and methods
 
-DEF-INCOME-BANDS, DEF-COST-BURDEN, DEF-SUPPORTED, DEF-SUPPORT-PLACEMENT, DEF-MARKET-RENT, DEF-UNITS. Methods MTH-HHSIZE, MTH-AMI-AXIS, MTH-SUPPORT.
+DEF-INCOME-BANDS, DEF-COST-BURDEN, DEF-SUPPORTED, DEF-SUPPORT-PLACEMENT, DEF-MARKET-RENT, DEF-UNITS, DEF-SUPPORTIVE-HOMES. Methods MTH-SPECTRUM (the nine build steps, `methods/spectrum-build.md`), MTH-HHSIZE, MTH-AMI-AXIS, MTH-BURDEN-LAYERS, MTH-SUPPORT, MTH-NO-SUPPORT.
 
 ## Project rules and rulings
 
