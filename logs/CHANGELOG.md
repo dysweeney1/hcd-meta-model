@@ -4,6 +4,15 @@ Dated changes to sources, definitions, methods and rules in this repository. New
 
 To be notified of new entries, use **Watch** on this repository.
 
+## 2026-12-21
+
+- **Supportive housing working estimates** (DEF-OPEX, MTH-PSH-COST): operations $16,800 and critical services $10,700 a supportive home a year, both labeled as estimates. Was a combined $15,600 in the dashboard and scenario slides, and the State minimum plus a remainder in the convening deck. The combined $27,500 follows the draft Home Together 2030 plan and is unchanged in the deck. Ruled by Dylan Sweeney. To confirm with H&H: the services estimate, and whether the plan's cost is before or after resident rent.
+- **Supportive homes shown one way** (DEF-SUPPORTIVE-HOMES, DEF-SUPPORTED): 4,178 supportive homes and 30,063 other affordable homes in every product. Was 3,510 and 30,731 in the data model and dashboard. The total, 50,516 supported households, is unchanged. Added supportive homes now lift one household each in scenarios; they had lifted about 1,190 per 1,000. Ruled by Dylan Sweeney.
+- **Standard for Housing Cost Spectrum charts** (`standards/charts-and-design.md`): 0% to 250% of area median income, support next to the affordability line, homeless residents at the bottom edge from zero to SSI income, solid for reported counts and hatched for estimates. Names: Affording market rates, Cost burdened, Severely cost burdened, Sheltered homeless, Unsheltered homeless. Ruled by Dylan Sweeney.
+- **Interventions by income** added to the chart standard: brackets under the spectrum by kind of help.
+- **Sources added:** SRC-SSI, SRC-CSH-SERVICES, SRC-STATE-SERVICES-CAP. The spectrum's affordable homes count is credited to SRC-HNE, as ruled December 3, 2026; the project file had listed SRC-HIH.
+- Products updated: data model, live dashboard, build deck, convening deck, Behind the Figures, artboards (build steps, sequence and interventions). Products to update: the hosted dashboard copy; the remaining spectrum artboards; Annual Report 6, Section 1.
+
 ## 2026-12-18
 
 - **Housing Cost Spectrum scenario, program and dollars views rebuilt on the December 15 model** (MTH-SPECTRUM step 9): the build deck's scenario slides (Housing Plan, RHNA, workforce homes, both together, rent pressure, 1,000 more homes, programs held in place, occupations, public dollars) now use HUD CHAS 2019 to 2023 with households placed by size-adjusted share of median income, replacing December 7 figures on the Census dollar axis. No rules changed. Open for the steward: supportive homes shown two ways (3,510 outside affordable homes in the data model, 4,178 in all in the build steps; same total); the dashboard's program-impact panel shows no effect for vouchers and Measure A1 under the December 15 placement rule (figures computed by the step 8 method instead); supportive homes lift about 1,190 households per 1,000 added; public benefit redefined as the drop in the remaining gap to rent pending a ruling; supportive housing operations and services still a combined $15,600 a home (DEF-OPEX requires a split).
