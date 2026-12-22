@@ -14,6 +14,7 @@ ALIGN, the Alameda County Local Integrated Grants Network, is HCD's grants manag
 
 - ALIGN is a source of record (SRC-ALIGN). It is read only for analysis: data flow from ALIGN into dashboards, reports and models, never back.
 - ALIGN is the source of truth for homes and affordability levels in developments HCD funds (ruled December 22, 2026). Products are updated to match it, with the date of the read.
+- ALIGN is intended to govern commitments and funding sources once those records are complete. Until then SRC-CAPITAL governs them (ruled December 22, 2026).
 - Other figures read from ALIGN enter published products by ruling, with the date of the read. For those figures, ALIGN operating records are not a reporting basis until a product that owns the figure adopts them.
 - An incomplete record is completed in ALIGN by program staff, not filled in by analysis work.
 

@@ -48,7 +48,7 @@ Every shared figure, its owning dashboard and every place it appears are listed 
 | Source ID | Used for | Vintage or extract |
 |---|---|---|
 | SRC-AUDITOR | Every expenditure figure | Expenditure reports through June 30, 2024, June 30, 2025 and June 30, 2026. FY2025-26 staff costs include an estimated fourth quarter |
-| SRC-CAPITAL | Project list, commitments, capital stacks | Through July 1, 2026 |
+| SRC-CAPITAL | Project list, commitments and capital stacks, until those records are complete in ALIGN | Through July 1, 2026 |
 | SRC-MA1-CONTRACTS | Construction contracts and subcontracts in the rental dashboard | 39 of 56 developments have records; figures for the rest are marked as estimates |
 | SRC-ALIGN | Homes, affordability levels, rental status and construction dates; Innovation Fund awards | Read only, by dated read. Source of truth for homes and affordability levels (ruled December 22, 2026) |
 | SRC-LOANS | AC Boost and Renew AC loans | Hello Housing, May 29, 2026; Habitat for Humanity East Bay/Silicon Valley, May 14, 2026 |
@@ -56,7 +56,7 @@ Every shared figure, its owning dashboard and every place it appears are listed 
 | SRC-EEO | Construction workforce benchmarks | 2014 to 2018 |
 | SRC-MA1-REPORTS | Reporting-period figures as adopted | Annual Report 5 figures as of June 30, 2024 |
 | SRC-PROGRAM-INCOME | Program income added to fund totals | Plan amounts, rounded |
-| SRC-FMR, SRC-TCAC | Market and restricted rent in the embedded subsidy model | FY2026 Fair Market Rent, Oakland-Fremont, since December 16, 2026 (Rental v41). Restricted rent by affordability level and home size |
+| SRC-ZORI, SRC-TCAC | Market and restricted rent in the embedded subsidy model | Zillow typical asking rent, January to June 2026; TCAC 2026 maximum rent for each home's affordability level and bedrooms (ruled December 22, 2026). Rental v41 still uses the FY2026 Fair Market Rent and needs update |
 | SRC-TERNER-COMPLEXITY | Cost of layering public funding | April 2025 |
 | SRC-PUBLIC-BENEFIT | Public benefit estimates in the rental dashboard's Impact tab | As cited in the dashboard |
 | SRC-BASEMAPS | Project maps | As cited on each map |
@@ -127,6 +127,8 @@ Ruled by Dylan Sweeney. A later ruling replaces an earlier one where they differ
 - December 3, 2026: OakDays and Edes Avenue, the Homekey hotel conversions, are tracked under the Acquisition and Opportunity Fund, and the $21.5 million moved from Homeownership Development goes to that fund. Their homes stay in the rental counts with a note; their dollars are shown under Acquisition and Opportunity. Spending figures do not change.
 - December 16, 2026: Fair Market Rent inputs move to FY2026; CHAS 2019 to 2023 and the household size model apply to all work going forward (Annual Report 6, Section 1 already uses them).
 - December 22, 2026: ALIGN is the source of truth for homes and affordability levels. Headline counts include every new home in a development, including moderate-income and market-rate homes and homes for building staff. Breakdowns group those homes as "Moderate income and building staff". This applies to every dashboard and to Annual Report 6 onward. Annual Reports 1 to 5 keep their figures as adopted.
+- December 22, 2026: the embedded subsidy model compares each home's TCAC maximum rent, by affordability level and bedrooms, with the Zillow typical asking rent in place of the HUD Fair Market Rent. This replaces the December 16, 2026 ruling for this model only.
+- December 22, 2026: ALIGN is intended to govern commitments and funding sources. SRC-CAPITAL governs them until the ALIGN records are complete.
 - December 7, 2026: in Annual Report 6, one note in the Executive Summary explains the OakDays and Edes Avenue treatment in place of asterisks. 95th and International stays in the portfolio as the one new commitment of the period.
 
 ## Update steps

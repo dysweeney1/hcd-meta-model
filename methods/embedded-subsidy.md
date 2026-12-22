@@ -8,39 +8,41 @@ The rent that tenants of a restricted affordable home save, compared with market
 
 ## Method
 
-For each development:
+Revised December 22, 2026. For each development:
 
-1. Group homes by size (bedrooms) and affordability level. Homes and affordability levels come from ALIGN (SRC-ALIGN, ruled December 22, 2026).
-2. Market rent for each home is the HUD Fair Market Rent for its size (SRC-FMR). Restricted rent is the rent allowed at its affordability level and size (SRC-TCAC limits).
-3. Monthly embedded subsidy for a home is market rent less restricted rent.
-4. Lifetime embedded subsidy is the monthly amount times 12 times the restriction term (55 years for Measure A1), summed across homes.
-
-Measure A1 reporting applies steps 2 to 4 at each development's average home size and average affordability level.
+1. List every home with an income limit by affordability level and number of bedrooms, from ALIGN (SRC-ALIGN).
+2. Restricted rent for each home is the California Tax Credit Allocation Committee (TCAC) maximum rent for its affordability level and bedrooms (SRC-TCAC, 2026 limits for Alameda County). A single-room home uses the studio limit. A 15% level is not published and is taken as 15% of the 100% limit.
+3. Market rent is the Zillow Observed Rent Index typical asking rent for Alameda County (SRC-ZORI).
+4. Monthly embedded subsidy for a home is market rent less restricted rent. When the restricted rent is higher, the home counts as zero.
+5. Lifetime embedded subsidy is the monthly amount times 12 times the restriction term (55 years for Measure A1), summed across homes.
 
 Conventions:
 
 - Nominal dollars, no rent growth and no discounting.
-- State the basis: Measure A1-restricted homes only, or all homes in the development except managers' units.
+- Homes with income limits only. Market-rate homes and homes for building staff have no restricted rent and are left out.
+- State the basis: Measure A1-restricted homes only, or all homes with income limits in the development. The Measure A1-restricted amount is the development's total times the share of its homes that Measure A1 restricts.
+- A development without home-level records in ALIGN has no estimate. State how many developments an estimate covers.
 - Ratios (embedded subsidy per Measure A1 dollar, per local subsidy dollar) are averages of project-level ratios. Label them as such.
 
-## Inputs (ruled December 16, 2026)
+## Inputs (ruled December 22, 2026)
 
-Market rent is the **FY2026** HUD Fair Market Rent, Oakland-Fremont area (Alameda and Contra Costa counties):
+| Input | Value |
+|---|---|
+| Market rent | Zillow Observed Rent Index, Alameda County, all home sizes, January to June 2026 average: $2,790 a month |
+| Restricted rent | TCAC maximum rents effective May 1, 2026. At 100% of area median income: studio $2,970, 1 bedroom $3,182, 2 bedrooms $3,820, 3 bedrooms $4,412, 4 bedrooms $4,922 |
 
-| Studio | 1 bedroom | 2 bedrooms | 3 bedrooms | 4 bedrooms |
-|---|---|---|---|---|
-| $2,142 | $2,385 | $2,912 | $3,724 | $4,413 |
+TCAC limits: https://www.treasurer.ca.gov/sites/default/files/ctcac/2026%20RENT%20Limits%205-1-26%2B.pdf
 
-Source: HUD, FY2026 Fair Market Rent schedule. Earlier editions of the model used 2025 Fair Market Rents; products built on them carry that date until rebuilt.
-
-Do not mix this area-wide Fair Market Rent with Small Area Fair Market Rents (by ZIP code) or with asking rents. If a product uses another market rent, name it.
+These inputs replace the HUD Fair Market Rent (FY2026, ruled December 16, 2026) and the use of each development's average home size and average affordability level. Do not compare results across the two methods without saying so.
 
 ## Limits
 
-- Fair Market Rent is the 40th percentile rent plus utilities for recent movers, not the rent a specific tenant would otherwise pay.
+- The Zillow rent is one figure for all home sizes. Set against studios and one-bedroom homes, it raises the estimate; set against homes with three or more bedrooms, it lowers it.
+- Asking rents usually leave out utilities, while TCAC limits include them. This lowers the estimate.
+- The asking rent is not the rent a specific tenant would otherwise pay.
 - Restricted rents are maximums; actual rents can be lower, which would raise the subsidy.
 - No adjustment for vacancy, turnover or early loss of restrictions.
 
 ## Open
 
-- Whether moderate-income and market-rate homes in mixed-income buildings are left out of the all-homes basis, as managers' units are. For the steward to rule.
+- Whether to adjust the Zillow rent for home size. For the steward to rule.
