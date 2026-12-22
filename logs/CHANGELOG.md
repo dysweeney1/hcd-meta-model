@@ -4,6 +4,15 @@ Dated changes to sources, definitions, methods and rules in this repository. New
 
 To be notified of new entries, use **Watch** on this repository.
 
+## 2026-12-22
+
+- **ALIGN is the source of truth for homes and affordability levels** (SRC-ALIGN, SRC-CAPITAL) in developments HCD funds. Was: the owning dashboard's figure, built from the capital investment workbook, stood until a ruling adopted each ALIGN figure. Commitments and capital stacks stay with SRC-CAPITAL, and expenditures stay on the Auditor-Controller basis. Ruled by Dylan Sweeney.
+- **Headline home counts include every new home** (new DEF-HOME-COUNT): homes with income limits, moderate-income and market-rate homes in mixed-income buildings, and homes for building staff. DEF-SUPPORTED, which counts households, does not change. Ruled by Dylan Sweeney.
+- **Affordability level groups set** (new DEF-AFFORD-LEVELS): 20% of area median income or less, 21% to 30%, 31% to 50%, 51% to 80%, and "Moderate income and building staff". The last group replaces "not itemized" and separate lines for managers' homes. Ruled by Dylan Sweeney.
+- **Embedded subsidy inputs** (MTH-EMBEDDED-SUBSIDY): homes and affordability levels now come from ALIGN. Modeled savings need a rerun. Whether market-rate homes are left out of the all-homes basis is open.
+- **Measure A1 project file:** product versions and addresses brought up to December 22, 2026.
+- Products to update: Affordable Rental Development Program dashboard (homes, affordability levels, embedded subsidy); Measure A1 overview site; Annual Report 6. To check for these figures: Pipeline and Assets, Program Trends, and Home Is Here products. Annual Reports 1 to 5 keep their figures as adopted.
+
 ## 2026-12-21
 
 - **Supportive housing working estimates** (DEF-OPEX, MTH-PSH-COST): operations $16,800 and critical services $10,700 a supportive home a year, both labeled as estimates. Was a combined $15,600 in the dashboard and scenario slides, and the State minimum plus a remainder in the convening deck. The combined $27,500 follows the draft Home Together 2030 plan and is unchanged in the deck. Ruled by Dylan Sweeney. To confirm with H&H: the services estimate, and whether the plan's cost is before or after resident rent.

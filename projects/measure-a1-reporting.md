@@ -2,7 +2,7 @@
 
 Steward: Dylan Sweeney, Policy and Programs Manager, HCD
 Status: active
-Last updated: December 16, 2026
+Last updated: December 22, 2026
 
 Read `AGENTS.md` first. This file adds the rules for this project only.
 
@@ -12,17 +12,17 @@ Reporting and accountability for Measure A1, the $580 million general obligation
 
 ## Products
 
-Versions as of December 16, 2026. The public copy can be older than the latest version: cite the version and date of the copy you used.
+Versions as of December 22, 2026. The public copy can be older than the latest version: cite the version and date of the copy you used.
 
 ### Public products
 
 | Product | Type | Public address | Public version | Latest version | Data through | Owns |
 |---|---|---|---|---|---|---|
-| Measure A1 overview site | Web page | https://measurea1.acgov.org/ | v50 (October 23, 2026) | v54 (November 22, 2026) | June 30, 2026 | No figures of its own; shows the dashboards' figures |
-| Expenditure Accounting | Dashboard | https://www.achcd.org/wp-content/uploads/2026/10/ma1-expenditure-dashboard.html | v29 (October 23, 2026) | v31 (December 3, 2026) | June 30, 2026 | Every expenditure, allocation, transfer and program income figure |
-| Affordable Rental Development Program | Dashboard | https://www.achcd.org/wp-content/uploads/2026/10/ma1-rental-dashboard.html | v37 (October 22, 2026) | v39 (November 22, 2026) | Status as of July 1, 2026; ALIGN read November 22, 2026 (v39) | Commitments, homes, affordability levels, set-asides, capital stacks, embedded subsidy, project status and construction dates |
+| Measure A1 overview site | Web page | https://measurea1.acgov.org/ | v61 (December 22, 2026) | v61 | June 30, 2026 | No figures of its own; shows the dashboards' figures |
+| Expenditure Accounting | Dashboard | https://www.achcd.org/wp-content/uploads/2026/12/ma1-expenditure-dashboard.html | v31 (December 3, 2026) | v31 | June 30, 2026 | Every expenditure, allocation, transfer and program income figure |
+| Affordable Rental Development Program | Dashboard | https://www.achcd.org/wp-content/uploads/2026/12/ma1-rental-dashboard.html | v41 (December 22, 2026) | v41; needs update to the December 22, 2026 ruling on homes and affordability levels | Status as of July 1, 2026 | Commitments, set-asides, capital stacks and embedded subsidy. Publishes homes, affordability levels, project status and construction dates from ALIGN |
 | Homeownership Programs | Dashboard | https://www.achcd.org/wp-content/uploads/2026/10/ma1-homeownership-dashboard.html | v12 (October 22, 2026) | v12 | May 2026 | AC Boost and Renew AC loans |
-| Labor and Workforce Compliance | Dashboard | https://www.achcd.org/wp-content/uploads/2026/10/ma1-labor-dashboard.html | v14 (October 22, 2026) | v18 (November 22, 2026) | Payroll June 30, 2025; contracting June 30, 2026 (v18) | Work hours, jobs, local hire, equity priority hire, apprentice hours, contracting goals |
+| Labor and Workforce Compliance | Dashboard | https://www.achcd.org/wp-content/uploads/2026/12/ma1-labor-dashboard.html | v18 (November 22, 2026) | v18 | Payroll June 30, 2025; contracting June 30, 2026 (v18) | Work hours, jobs, local hire, equity priority hire, apprentice hours, contracting goals |
 
 ### Annual reports
 
@@ -48,15 +48,15 @@ Every shared figure, its owning dashboard and every place it appears are listed 
 | Source ID | Used for | Vintage or extract |
 |---|---|---|
 | SRC-AUDITOR | Every expenditure figure | Expenditure reports through June 30, 2024, June 30, 2025 and June 30, 2026. FY2025-26 staff costs include an estimated fourth quarter |
-| SRC-CAPITAL | Project list, commitments, unit mix, capital stacks | Through July 1, 2026 |
+| SRC-CAPITAL | Project list, commitments, capital stacks | Through July 1, 2026 |
 | SRC-MA1-CONTRACTS | Construction contracts and subcontracts in the rental dashboard | 39 of 56 developments have records; figures for the rest are marked as estimates |
-| SRC-ALIGN | Rental status, homes and construction dates; Innovation Fund awards | Read only, by dated read and ruling. Rental v39 uses the November 22, 2026 read |
+| SRC-ALIGN | Homes, affordability levels, rental status and construction dates; Innovation Fund awards | Read only, by dated read. Source of truth for homes and affordability levels (ruled December 22, 2026) |
 | SRC-LOANS | AC Boost and Renew AC loans | Hello Housing, May 29, 2026; Habitat for Humanity East Bay/Silicon Valley, May 14, 2026 |
 | SRC-PAYROLL | Labor and workforce | Elation payroll through June 30, 2025. City of Oakland LCPtracker: completed projects use the December 31, 2024 export, projects then in construction the June 30, 2025 export. Contracting payments (BU305) through June 30, 2026 |
 | SRC-EEO | Construction workforce benchmarks | 2014 to 2018 |
 | SRC-MA1-REPORTS | Reporting-period figures as adopted | Annual Report 5 figures as of June 30, 2024 |
 | SRC-PROGRAM-INCOME | Program income added to fund totals | Plan amounts, rounded |
-| SRC-FMR, SRC-TCAC | Market and restricted rent in the embedded subsidy model | FY2026 Fair Market Rent, Oakland-Fremont, going forward (ruled December 16, 2026); Rental v39 still uses 2025 and needs update. Restricted rent by affordability level and home size |
+| SRC-FMR, SRC-TCAC | Market and restricted rent in the embedded subsidy model | FY2026 Fair Market Rent, Oakland-Fremont, since December 16, 2026 (Rental v41). Restricted rent by affordability level and home size |
 | SRC-TERNER-COMPLEXITY | Cost of layering public funding | April 2025 |
 | SRC-PUBLIC-BENEFIT | Public benefit estimates in the rental dashboard's Impact tab | As cited in the dashboard |
 | SRC-BASEMAPS | Project maps | As cited on each map |
@@ -65,7 +65,7 @@ Annual Report 6, Section 1 also draws on SRC-CHAS, SRC-ACS-5Y, SRC-PSH, SRC-ZORI
 
 ## Definitions
 
-Shared definitions that apply: DEF-DEV-STAGES, DEF-DEV-COST, DEF-MARKET-RENT, DEF-DATES, DEF-GEOGRAPHY, DEF-UNITS; and, in Annual Report 6, Section 1, DEF-INCOME-BANDS, DEF-COST-BURDEN, DEF-SUPPORTED, DEF-SUPPORTIVE-HOMES and DEF-HOMELESS.
+Shared definitions that apply: DEF-HOME-COUNT, DEF-AFFORD-LEVELS, DEF-DEV-STAGES, DEF-DEV-COST, DEF-MARKET-RENT, DEF-DATES, DEF-GEOGRAPHY, DEF-UNITS; and, in Annual Report 6, Section 1, DEF-INCOME-BANDS, DEF-COST-BURDEN, DEF-SUPPORTED, DEF-SUPPORTIVE-HOMES and DEF-HOMELESS.
 
 Project terms:
 
@@ -74,7 +74,8 @@ Project terms:
 | Rental development | One record per development. BFHP Hope Center's permanent and temporary components count once. |
 | Started | Construction loan closing date in ALIGN. |
 | Completed | Initial occupancy date in ALIGN for completed projects; actual or estimated construction completion otherwise. The month sets the fiscal year. |
-| Affordability level | The income level a home is restricted to (at or below 20%, 21% to 30%, 31% to 50%, 51% to 80% of area median income). It describes the home's rent restriction, not the resident's income band in DEF-INCOME-BANDS. |
+| Homes (headline count) | Every home in the development, from ALIGN, including moderate-income and market-rate homes and homes for building staff (DEF-HOME-COUNT). |
+| Affordability level | The income level a home is restricted to (at or below 20%, 21% to 30%, 31% to 50%, 51% to 80% of area median income), from ALIGN. A last group, "Moderate income and building staff", holds the remaining homes so the groups add to the headline count (DEF-AFFORD-LEVELS). It describes the home's rent restriction, not the resident's income band in DEF-INCOME-BANDS. |
 | Homelessness set-aside | Homes that a regulatory agreement reserves for people leaving homelessness. It overlaps affordability levels, so the two are not added. |
 | Committed, drawn, expended | Committed is the County's loan commitment; drawn and expended are payments on the Auditor-Controller basis. |
 | Funded (Renew AC) | Loans funded as reported by the administrator. The Auditor-Controller basis shows draws, which are lower. State which one is used. |
@@ -99,7 +100,7 @@ Project terms:
 ## Project rules
 
 - The Auditor-Controller basis is authoritative for expenditures. The expenditure dashboard and the adopted annual reports set the expense categories, which differ slightly from the Auditor's report; check with the steward before restating prior years.
-- ALIGN is read only. Figures move from ALIGN into the suite by ruling, never back. Until a ruling adopts an ALIGN figure, the owning dashboard's figure stands and the difference is logged.
+- ALIGN is read only. It is the source of truth for homes and affordability levels; the suite is updated to match it. For other figures, until a ruling adopts an ALIGN figure, the owning dashboard's figure stands and the difference is logged.
 - Public site figures are program to date from the dashboards; avoid report-period framing such as "delivered this period".
 - Development spending is framed as investment ("total development investment").
 - Plum highlights the reporting period in every time series chart.
@@ -125,6 +126,7 @@ Ruled by Dylan Sweeney. A later ruling replaces an earlier one where they differ
 - November 30, 2026: Annual Report 6 compares restricted rent with the typical asking rent (SRC-ZORI); by home size it uses a HUD Fair Market Rent measure, because asking rent is not published by home size.
 - December 3, 2026: OakDays and Edes Avenue, the Homekey hotel conversions, are tracked under the Acquisition and Opportunity Fund, and the $21.5 million moved from Homeownership Development goes to that fund. Their homes stay in the rental counts with a note; their dollars are shown under Acquisition and Opportunity. Spending figures do not change.
 - December 16, 2026: Fair Market Rent inputs move to FY2026; CHAS 2019 to 2023 and the household size model apply to all work going forward (Annual Report 6, Section 1 already uses them).
+- December 22, 2026: ALIGN is the source of truth for homes and affordability levels. Headline counts include every new home in a development, including moderate-income and market-rate homes and homes for building staff. Breakdowns group those homes as "Moderate income and building staff". This applies to every dashboard and to Annual Report 6 onward. Annual Reports 1 to 5 keep their figures as adopted.
 - December 7, 2026: in Annual Report 6, one note in the Executive Summary explains the OakDays and Edes Avenue treatment in place of asterisks. 95th and International stays in the portfolio as the one new commitment of the period.
 
 ## Update steps

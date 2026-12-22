@@ -10,7 +10,7 @@ The rent that tenants of a restricted affordable home save, compared with market
 
 For each development:
 
-1. Group homes by size (bedrooms) and affordability level.
+1. Group homes by size (bedrooms) and affordability level. Homes and affordability levels come from ALIGN (SRC-ALIGN, ruled December 22, 2026).
 2. Market rent for each home is the HUD Fair Market Rent for its size (SRC-FMR). Restricted rent is the rent allowed at its affordability level and size (SRC-TCAC limits).
 3. Monthly embedded subsidy for a home is market rent less restricted rent.
 4. Lifetime embedded subsidy is the monthly amount times 12 times the restriction term (55 years for Measure A1), summed across homes.
@@ -40,3 +40,7 @@ Do not mix this area-wide Fair Market Rent with Small Area Fair Market Rents (by
 - Fair Market Rent is the 40th percentile rent plus utilities for recent movers, not the rent a specific tenant would otherwise pay.
 - Restricted rents are maximums; actual rents can be lower, which would raise the subsidy.
 - No adjustment for vacancy, turnover or early loss of restrictions.
+
+## Open
+
+- Whether moderate-income and market-rate homes in mixed-income buildings are left out of the all-homes basis, as managers' units are. For the steward to rule.

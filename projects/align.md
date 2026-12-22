@@ -2,7 +2,7 @@
 
 Steward: Dylan Sweeney, Policy and Programs Manager, HCD
 Status: active (live since July 1, 2026)
-Last updated: December 16, 2026
+Last updated: December 22, 2026
 
 Read `AGENTS.md` first. This file adds the rules for this project only.
 
@@ -13,8 +13,9 @@ ALIGN, the Alameda County Local Integrated Grants Network, is HCD's grants manag
 ## Role in the meta model
 
 - ALIGN is a source of record (SRC-ALIGN). It is read only for analysis: data flow from ALIGN into dashboards, reports and models, never back.
-- Figures read from ALIGN enter published products by ruling, with the date of the read.
-- ALIGN operating records are not themselves a reporting basis until a product that owns the figure adopts them.
+- ALIGN is the source of truth for homes and affordability levels in developments HCD funds (ruled December 22, 2026). Products are updated to match it, with the date of the read.
+- Other figures read from ALIGN enter published products by ruling, with the date of the read. For those figures, ALIGN operating records are not a reporting basis until a product that owns the figure adopts them.
+- An incomplete record is completed in ALIGN by program staff, not filled in by analysis work.
 
 ## Products
 
